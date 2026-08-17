@@ -1,0 +1,23 @@
+🚀 Starting test execution...
+file:///home/navdisenyo/.npm/_npx/8ddf6bea01b2519d/node_modules/@testsprite/testsprite-mcp/dist/index.js:136006
+            throw new Error(`Failed to open browser: ${error}`);
+            ^
+
+Error: Failed to open browser: Error: Command failed: open "http://localhost:34141/modification?project_path=%2Fhome%2Fnavdisenyo%2Fmenu&project_name=menu&mcp_port=34141&mode=execution&original_port=8000&context=Test+execution+in+progress..."
+/usr/bin/open: 882: www-browser: not found
+/usr/bin/open: 882: links2: not found
+/usr/bin/open: 882: elinks: not found
+/usr/bin/open: 882: links: not found
+/usr/bin/open: 882: lynx: not found
+/usr/bin/open: 882: w3m: not found
+xdg-open: no method available for opening 'http://localhost:34141/modification?project_path=%2Fhome%2Fnavdisenyo%2Fmenu&project_name=menu&mcp_port=34141&mode=execution&original_port=8000&context=Test+execution+in+progress...'
+
+    at file:///home/navdisenyo/.npm/_npx/8ddf6bea01b2519d/node_modules/@testsprite/testsprite-mcp/dist/index.js:136006:19
+    at ChildProcess.exithandler (node:child_process:430:5)
+    at ChildProcess.emit (node:events:524:28)
+    at maybeClose (node:internal/child_process:1104:16)
+    at Socket.<anonymous> (node:internal/child_process:456:11)
+    at Socket.emit (node:events:524:28)
+    at Pipe.<anonymous> (node:net:343:12)
+
+Node.js v20.19.6
